@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis AI",
+  "description": "Telugu-first personal AI assistant with a futuristic JARVIS HUD, Google Gemini intelligence, voice input/output, and private local memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
